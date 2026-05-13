@@ -1,0 +1,35 @@
+BUSINESS INSIGHTS
+
+1. Approximately 27% of customers churned, indicating a significant customer retention challenge.
+
+2. Customers with month-to-month contracts showed the highest churn rate compared to long-term contract customers.
+
+3. Customers using electronic check payment methods exhibited higher churn behavior.
+
+4. Customers with shorter tenure were more likely to churn, indicating high early-stage customer loss.
+
+5. Customers with higher monthly charges showed increased churn probability.
+
+6. Fiber optic internet service customers demonstrated relatively higher churn compared to other service categories.
+
+7. Senior citizens showed noticeable churn behavior, suggesting the need for better customer support and accessibility.
+
+8. Long-term customers contributed more stable retention and higher overall customer value.
+
+BUSINESS RECOMMENDATIONS
+
+1. Encourage customers to switch from month-to-month contracts to long-term plans through discounts and loyalty benefits.
+
+2. Improve onboarding and customer engagement during the initial months to reduce early customer churn.
+
+3. Evaluate pricing strategies and improve value perception for customers with high monthly charges.
+
+4. Improve service quality and customer satisfaction for fiber optic internet users.
+
+5. Provide better customer support and simpler user experiences for senior citizens.
+
+6. Promote stable and automated payment methods to improve customer retention.
+
+7. Implement proactive retention strategies for customers identified as high-risk churn candidates.
+
+8. Continuously monitor customer behavior and churn trends using analytics dashboards and reporting systems.
