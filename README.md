@@ -173,6 +173,29 @@ Performed correlation analysis on numerical features.
 
 * Strong relationships existed between tenure and total charges.
 
+
+## 10.Power BI Dashboard
+
+An interactive Power BI dashboard was created for customer churn and retention analysis.
+
+### Dashboard Features
+
+* KPI Cards
+* Churn Distribution Analysis
+* Contract-wise Churn Analysis
+* Payment Method Analysis
+* Tenure vs Churn Analysis
+* Monthly Charges Analysis
+* Internet Service Analysis
+* Interactive Filters & Slicers
+
+### Dashboard Preview
+
+(Add dashboard screenshot here)
+
+---
+
+
 ---
 
 # Business Insights
